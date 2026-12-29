@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798555782|4729956';
+const CACHE_VERSION = '1798556165|2914305';
 /** @type {string} */
 const CACHE_PREFIX = 'Resident UIT-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
